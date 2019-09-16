@@ -1,0 +1,1 @@
+Whirlpool State Park is a 109-acre (0.44 km2) state park[2] located in Niagara County, New York,[5] north of the city of Niagara Falls. The park overlooks the Niagara Whirlpool on the Niagara River and the lower Niagara Gorge.
